@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Work — thenuvior</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css"/>
+</head>
+<body>
+<main class="frame">
+
+  <!-- HEADER -->
+  <header class="header">
+    <a class="brand" href="/index.html">
+      <div class="brandLogo"><img src="/assets/img/logo.png" alt="thenuvior logo"></div>
+      <div class="brandText"><b>thenuvior</b><span>CGI • Creative Studio</span></div>
+    </a>
+
+    <div class="rightZone">
+      <div class="lang">
+        <button data-lang="en">EN</button>
+        <button data-lang="ru">RU</button>
+      </div>
+
+      <nav class="nav">
+        <a class="pill" data-nav href="/index.html" data-i18n="nav.home">Home</a>
+        <a class="pill" data-nav href="/work.html" data-i18n="nav.work">Work</a>
+        <a class="pill" data-nav href="/services.html" data-i18n="nav.services">Services</a>
+        <a class="pill" data-nav href="/team.html" data-i18n="nav.team">Team</a>
+        <a class="pill" data-nav href="/contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Drawer -->
+  <div class="drawer" id="drawer">
+    <div class="drawerPanel">
+      <div class="drawerTop"><div>Menu</div><button class="xBtn" id="drawerClose">✕</button></div>
+      <div class="drawerLinks">
+        <a class="dLink" href="/index.html" data-i18n="nav.home">Home</a>
+        <a class="dLink" href="/work.html" data-i18n="nav.work">Work</a>
+        <a class="dLink" href="/services.html" data-i18n="nav.services">Services</a>
+        <a class="dLink" href="/team.html" data-i18n="nav.team">Team</a>
+        <a class="dLink" href="/contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="drawerBottom">
+        <div class="small">Language</div>
+        <div class="lang"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOP -->
+  <section class="section sm">
+    <div class="container">
+      <div class="workHeadRow">
+        <div class="workIntro">
+          <h1 class="h1" data-i18n="cases.h">Selected Work</h1>
+
+        </div>
+
+        <a class="btn accent" href="/contact.html" data-i18n="srv.cta">Start a Project</a>
+      </div>
+
+      <div class="hairline" style="margin-top:14px;"></div>
+
+      <!-- SERVICES GRID (click to open process) -->
+      <div class="workGrid">
+
+        <div class="svcCard" data-service="cgi">
+          <div class="svcMedia">
+            <img src="/assets/img/case1.jpg" alt="CGI / 3D preview">
+          </div>
+
+          <div class="svcTop">
+            <div class="svcNum">01</div>
+            <div class="svcBadge">CGI / 3D</div>
+          </div>
+          <div class="svcTitle">CGI / 3D Production</div>
+          <div class="svcDesc">Premium product CGI, lighting logic, cinematic animation, compositing.</div>
+          <div class="svcLink" data-i18n="case.more">Learn more ↗</div>
+          <div class="svcChevron">+</div>
+        </div>
+
+        <div class="svcCard" data-service="post">
+          <div class="svcMedia">
+            <img src="/assets/img/case2.jpg" alt="Video post preview">
+          </div>
+
+          <div class="svcTop">
+            <div class="svcNum">02</div>
+            <div class="svcBadge">VIDEO POST</div>
+          </div>
+          <div class="svcTitle">Video Post-Production</div>
+          <div class="svcDesc">Editing, color, sound design, motion — clean, cinematic, platform-ready.</div>
+          <div class="svcLink" data-i18n="case.more">Learn more ↗</div>
+          <div class="svcChevron">+</div>
+        </div>
+
+        <div class="svcCard" data-service="smm">
+          <div class="svcMedia">
+            <img src="/assets/img/case3.jpg" alt="SMM preview">
+          </div>
+
+          <div class="svcTop">
+            <div class="svcNum">03</div>
+            <div class="svcBadge">SMM SYSTEM</div>
+          </div>
+          <div class="svcTitle">Social Media System</div>
+          <div class="svcDesc">Strategy → rubrics → templates → production → posting. One coherent visual language.</div>
+          <div class="svcLink" data-i18n="case.more">Learn more ↗</div>
+          <div class="svcChevron">+</div>
+        </div>
+
+        <div class="svcCard" data-service="tech">
+          <div class="svcMedia">
+            <img src="/assets/img/case4.jpg" alt="Tech preview">
+          </div>
+
+          <div class="svcTop">
+            <div class="svcNum">04</div>
+            <div class="svcBadge">TECH</div>
+          </div>
+          <div class="svcTitle">Tech & Automation</div>
+          <div class="svcDesc">Landing pages, lead routing, integrations — no heavy backend when not needed.</div>
+          <div class="svcLink" data-i18n="case.more">Learn more ↗</div>
+          <div class="svcChevron">+</div>
+        </div>
+
+        <div class="svcCard" data-service="brand">
+          <div class="svcMedia">
+            <img src="/assets/img/case5.jpg" alt="Branding preview">
+          </div>
+
+          <div class="svcTop">
+            <div class="svcNum">05</div>
+            <div class="svcBadge">BRANDING</div>
+          </div>
+          <div class="svcTitle">Branding & Editorial</div>
+          <div class="svcDesc">Identity systems, layouts, clean guidelines, premium perception.</div>
+          <div class="svcLink" data-i18n="case.more">Learn more ↗</div>
+          <div class="svcChevron">+</div>
+        </div>
+
+      </div>
+
+      <!-- раскрывающийся процесс -->
+      <div class="procWrap" id="procWrap" hidden>
+        <div class="procHeader">
+          <div class="procHeaderLeft">
+            <div class="procKicker">Our process</div>
+            <div class="procTitle" id="procTitle">—</div>
+          </div>
+          <button class="procClose" id="procClose" aria-label="Close">✕</button>
+        </div>
+        <div class="procBody" id="procBody"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footerRow">
+      <div>
+        <div style="font-weight:900;" data-i18n="footer.a">thenuvior</div>
+        <div class="small" data-i18n="footer.b">CGI • 3D • Video Post • SMM • Tech</div>
+      </div>
+      <div class="small">
+        <div data-i18n="footer.c">Email</div>
+        <a href="mailto:thenuvior@gmail.com" style="font-weight:900;">thenuvior@gmail.com</a>
+      </div>
+      <div class="small">© <span id="y"></span></div>
+    </div>
+  </footer>
+
+  <!-- ===== Process JSON (EN) ===== -->
+  <script type="application/json" data-proc="cgi" data-proc-lang="en">
+  {
+    "title":"CGI / 3D Production",
+    "steps":[
+      {"h":"Discovery & Product Understanding","p":"We study your product deeply — materials, form, audience, positioning. CGI is not just rendering — it’s perception engineering."},
+      {"h":"Visual Direction & Mood Development","p":"We define lighting logic, color temperature, cinematic references, and emotional tone. Every frame must feel intentional."},
+      {"h":"Production & Technical Build","p":"Modeling, shading, lighting, animation, camera choreography, compositing — built for premium perception."},
+      {"h":"Polish & Delivery Pack","p":"Final renders, still frames, motion cuts, platform exports. Delivered ready for ads and global campaigns."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="post" data-proc-lang="en">
+  {
+    "title":"Video Post-Production",
+    "steps":[
+      {"h":"Narrative Architecture","p":"We build emotional rhythm. Cuts are not random — they control energy, focus, and attention."},
+      {"h":"Editorial Flow & Structure","p":"Pacing, transitions, micro-moments, breathing space. We make the edit feel expensive."},
+      {"h":"Color & Atmosphere","p":"Color grading defines perception. Sound design shapes immersion and memorability."},
+      {"h":"Mastering & Platform Exports","p":"Each export is calibrated for TikTok / Instagram / YouTube / Ads — formats, safe-zones, bitrate."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="smm" data-proc-lang="en">
+  {
+    "title":"SMM System",
+    "steps":[
+      {"h":"Discovery & Market Audit","p":"We analyze niche, audience triggers, competitors and brand perception — to build a strategy that works."},
+      {"h":"Content Architecture","p":"Rubrics, visual system, templates, tone-of-voice. Not random posting — a coherent editorial language."},
+      {"h":"Production Workflow","p":"Photo, video, CGI and motion — all aligned with one visual identity for premium consistency."},
+      {"h":"Growth & Monitoring","p":"Analytics, iteration, optimization. We scale what works and cut what doesn’t."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="tech" data-proc-lang="en">
+  {
+    "title":"Tech & Automation",
+    "steps":[
+      {"h":"Funnel Strategy","p":"We design the user path: what they see, what they trust, and where they take action."},
+      {"h":"Interface & UX","p":"Minimal, clean UI that looks premium — fast, responsive, and focused on conversion."},
+      {"h":"Lead Routing & Integrations","p":"Forms to email, Telegram, Sheets, CRM — automation without heavy backend when not needed."},
+      {"h":"Optimization & Scaling","p":"Testing, performance, improvements. The system becomes faster, cleaner, and more effective."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="brand" data-proc-lang="en">
+  {
+    "title":"Branding & Editorial",
+    "steps":[
+      {"h":"Brand Discovery","p":"We define brand DNA: purpose, voice, positioning, and the exact vibe your audience should feel."},
+      {"h":"Visual Identity System","p":"Logo, typography logic, grid system, color roles — a system, not just a picture."},
+      {"h":"Editorial Language","p":"Layouts, spacing rules, image style, composition. Your brand becomes instantly recognizable."},
+      {"h":"Guidelines & Assets Pack","p":"Brand book + assets for social, web, print. Built to scale with consistency."}
+    ]
+  }
+  </script>
+
+  <!-- ===== Process JSON (RU) ===== -->
+  <script type="application/json" data-proc="cgi" data-proc-lang="ru">
+  {
+    "title":"CGI / 3D Продакшн",
+    "steps":[
+      {"h":"Анализ продукта и позиционирования","p":"Изучаем продукт глубоко — материалы, форму, аудиторию, позицию. CGI — это управление восприятием, а не просто рендер."},
+      {"h":"Визуальная стратегия и moodboard","p":"Определяем логику света, температуру цвета, кино-референсы и эмоциональный тон. Каждый кадр должен быть намеренным."},
+      {"h":"Продакшн и техническая сборка","p":"Моделинг, материалы, свет, анимация, работа камеры, композитинг — уровень премиум-рекламы."},
+      {"h":"Полировка и пакет выдачи","p":"Видео, статика, нарезки, адаптации, экспортные форматы. Всё готово для рекламы и масштабирования."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="post" data-proc-lang="ru">
+  {
+    "title":"Постпродакшн видео",
+    "steps":[
+      {"h":"Архитектура повествования","p":"Строим эмоцию и ритм. Склейки не случайны — они управляют энергией и вниманием."},
+      {"h":"Динамика и структура монтажа","p":"Темп, переходы, микромоменты, паузы. Делаем так, чтобы монтаж выглядел “дорого”."},
+      {"h":"Цвет и атмосфера","p":"Цвет формирует ощущение бренда. Саунд-дизайн создаёт погружение и запоминаемость."},
+      {"h":"Финальный мастеринг и экспорты","p":"Экспорт под TikTok / Instagram / YouTube / Ads: форматы, safe-zones, качество, битрейт."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="smm" data-proc-lang="ru">
+  {
+    "title":"SMM система",
+    "steps":[
+      {"h":"Аудит и анализ рынка","p":"Анализируем нишу, аудиторию, конкурентов и восприятие бренда — чтобы стратегия реально работала."},
+      {"h":"Контент-архитектура","p":"Рубрики, визуальная система, шаблоны, тон общения. Не хаотичный постинг — editorial система."},
+      {"h":"Продакшн поток","p":"Фото, видео, CGI, моушн — всё в едином стиле, чтобы визуал стабильно был премиальным."},
+      {"h":"Рост и контроль","p":"Аналитика, корректировки, оптимизация. Масштабируем рабочее — убираем лишнее."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="tech" data-proc-lang="ru">
+  {
+    "title":"Tech & Автоматизация",
+    "steps":[
+      {"h":"Стратегия воронки","p":"Проектируем путь пользователя: что он видит, чему доверяет, и где принимает решение."},
+      {"h":"Интерфейс и UX","p":"Минимализм, скорость, адаптивность. Дизайн выглядит премиально и ведёт к действию."},
+      {"h":"Заявки и интеграции","p":"Формы → email, Telegram, Sheets, CRM. Автоматизация без тяжёлого backend там, где он не нужен."},
+      {"h":"Оптимизация и масштабирование","p":"Тестируем, ускоряем, улучшаем. Система становится быстрее, чище и эффективнее."}
+    ]
+  }
+  </script>
+
+  <script type="application/json" data-proc="brand" data-proc-lang="ru">
+  {
+    "title":"Брендинг & Editorial",
+    "steps":[
+      {"h":"Исследование бренда","p":"Определяем ДНК бренда: смысл, голос, позицию и то чувство, которое должна испытать аудитория."},
+      {"h":"Система айдентики","p":"Логотип, типографика, сетка, роли цветов — это система, а не просто картинка."},
+      {"h":"Editorial язык","p":"Композиции, отступы, стиль изображений. Бренд становится узнаваемым с первого взгляда."},
+      {"h":"Гайдлайн и пакет ассетов","p":"Brand book + ассеты для соцсетей, сайта и печати. Готово к масштабированию."}
+    ]
+  }
+  </script>
+
+</main>
+
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/app.js"></script>
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+  window.TN_LANG?.initLang();
+</script>
+</body>
+</html>

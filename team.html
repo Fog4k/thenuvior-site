@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Team — thenuvior</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css"/>
+</head>
+<body>
+<main class="frame">
+
+  <header class="header">
+    <a class="brand" href="/index.html">
+      <div class="brandLogo"><img src="/assets/img/logo.png" alt=""></div>
+      <div class="brandText"><b>thenuvior</b><span>CGI • Creative Studio</span></div>
+    </a>
+
+    <div class="rightZone">
+      <div class="lang"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
+
+      <nav class="nav">
+        <a class="pill" data-nav href="/index.html" data-i18n="nav.home">Home</a>
+        <a class="pill" data-nav href="/work.html" data-i18n="nav.work">Work</a>
+        <a class="pill" data-nav href="/services.html" data-i18n="nav.services">Services</a>
+        <a class="pill" data-nav href="/team.html" data-i18n="nav.team">Team</a>
+        <a class="pill" data-nav href="/contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <button class="burger" id="burger"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer">
+    <div class="drawerPanel">
+      <div class="drawerTop"><div>Menu</div><button class="xBtn" id="drawerClose">✕</button></div>
+      <div class="drawerLinks">
+        <a class="dLink" href="/index.html" data-i18n="nav.home">Home</a>
+        <a class="dLink" href="/work.html" data-i18n="nav.work">Work</a>
+        <a class="dLink" href="/services.html" data-i18n="nav.services">Services</a>
+        <a class="dLink" href="/team.html" data-i18n="nav.team">Team</a>
+        <a class="dLink" href="/contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="drawerBottom">
+        <div class="small">Language</div>
+        <div class="lang"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section sm">
+    <div class="container">
+      <h1 class="h1" data-i18n="team.h">Team</h1>
+
+      <div class="hairline"></div>
+    </div>
+  </section>
+
+  <section class="section sm">
+    <div class="container">
+      <div class="teamGrid">
+        <div class="teamTile">
+          <img src="/assets/img/team1.jpg" alt="">
+          <div class="teamMeta">
+            <div class="teamName">Ramziddin G.</div>
+            <div class="teamRole">Founder / Creative Director</div>
+          </div>
+        </div>
+
+        <div class="teamTile">
+          <img src="/assets/img/team2.jpg" alt="">
+          <div class="teamMeta">
+            <div class="teamName">Sulton G.</div>
+            <div class="teamRole">Video Production Director</div>
+          </div>
+        </div>
+
+        <div class="teamTile">
+          <img src="/assets/img/team3.jpg" alt="">
+          <div class="teamMeta">
+            <div class="teamName">Khalim B.</div>
+            <div class="teamRole">3D Artist / Compositor</div>
+          </div>
+        </div>
+
+        <div class="teamTile">
+          <img src="/assets/img/team4.jpg" alt="">
+          <div class="teamMeta">
+            <div class="teamName">Nazima A.</div>
+            <div class="teamRole">SMM & Growth</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:14px; border-radius:26px; border:1px solid rgba(0,0,0,.10); background:rgba(0,0,0,.04); padding:18px;">
+        <div style="font-weight:900;" data-i18n="team.note.t">Collabs</div>
+        <div class="lead" style="margin-top:8px;" data-i18n="team.note.p">We’re open to collaborations...</div>
+        <div style="margin-top:12px;">
+          <a class="btn dark" href="/contact.html">Contact</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footerRow">
+      <div>
+        <div style="font-weight:900;" data-i18n="footer.a">thenuvior</div>
+        <div class="small" data-i18n="footer.b">CGI • 3D • Video Post • SMM • Tech</div>
+      </div>
+      <div class="small">
+        <div data-i18n="footer.c">Email</div>
+        <a href="mailto:thenuvior@gmail.com" style="font-weight:900;">thenuvior@gmail.com</a>
+      </div>
+      <div class="small">© <span id="y"></span></div>
+    </div>
+  </footer>
+
+</main>
+
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/app.js"></script>
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+  window.TN_LANG?.initLang();
+</script>
+</body>
+</html>

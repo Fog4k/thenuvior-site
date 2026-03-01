@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>thenuvior — CGI & Creative Studio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+
+<body>
+  <main class="frame">
+
+    <!-- HEADER -->
+    <header class="header">
+      <a class="brand" href="/index.html">
+        <div class="brandLogo">
+          <img src="/assets/img/logo.png" alt="thenuvior logo">
+        </div>
+        <div class="brandText">
+          <b>thenuvior</b>
+          <span>CGI • Creative Studio</span>
+        </div>
+      </a>
+
+      <div class="rightZone">
+        <div class="lang" aria-label="language">
+          <button data-lang="en">EN</button>
+          <button data-lang="ru">RU</button>
+        </div>
+
+        <nav class="nav">
+          <a class="pill" data-nav href="/index.html" data-i18n="nav.home">Home</a>
+          <a class="pill" data-nav href="/work.html" data-i18n="nav.work">Work</a>
+          <a class="pill" data-nav href="/services.html" data-i18n="nav.services">Services</a>
+          <a class="pill" data-nav href="/team.html" data-i18n="nav.team">Team</a>
+          <a class="pill" data-nav href="/contact.html" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <button class="burger" id="burger" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- drawer -->
+    <div class="drawer" id="drawer" aria-hidden="true">
+      <div class="drawerPanel">
+        <div class="drawerTop">
+          <div>Menu</div>
+          <button class="xBtn" id="drawerClose" aria-label="Close">✕</button>
+        </div>
+        <div class="drawerLinks">
+          <a class="dLink" href="/index.html" data-i18n="nav.home">Home</a>
+          <a class="dLink" href="/work.html" data-i18n="nav.work">Work</a>
+          <a class="dLink" href="/services.html" data-i18n="nav.services">Services</a>
+          <a class="dLink" href="/team.html" data-i18n="nav.team">Team</a>
+          <a class="dLink" href="/contact.html" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div class="drawerBottom">
+          <div class="small">Language</div>
+          <div class="lang">
+            <button data-lang="en">EN</button>
+            <button data-lang="ru">RU</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="section sm">
+      <div class="container">
+        <div class="hero">
+
+          <!-- VIDEO BACKGROUND -->
+          <div class="heroBg" aria-hidden="true">
+            <video autoplay muted loop playsinline preload="metadata">
+              <source src="/assets/video/shw1.mp4" type="video/mp4">
+            </video>
+          </div>
+
+          <!-- SHADING / COLOR -->
+          <div class="heroShade"></div>
+
+          <!-- CONTENT OVER VIDEO -->
+          <div class="heroInner">
+            <div class="heroTag">
+              <span class="dot"></span>
+              <span data-i18n="hero.tag">CGI / 3D • Video Post • SMM • Tech</span>
+            </div>
+
+            <h1 class="h1" style="margin-top:14px;" data-i18n="hero.title">
+              Minimal. Cinematic.<br />Global-level output.
+            </h1>
+
+            <p class="lead" style="color: rgba(255,255,255,.78);" data-i18n="hero.sub">
+              thenuvior — CGI-first creative studio with full-cycle delivery when needed.
+            </p>
+
+            <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+              <a class="btn" href="/work.html" data-i18n="hero.ctaWork">View Work</a>
+              <a class="btn" href="/contact.html" data-i18n="hero.ctaStart">Start a Project</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- STACKED CARDS like reference -->
+    <section class="section">
+      <div class="container">
+        <h2 class="h2" data-i18n="stack.h">What we do</h2>
+        
+        <div class="hairline"></div>
+
+        <div class="stackWrap">
+          <div class="stack">
+
+            <article class="stackCard" style="z-index: 1; background: rgba(0,0,0,.06);">
+              <div class="inner">
+                <div class="num">01</div>
+                <div class="title" data-i18n="c1.title">We speak modern visual language</div>
+                <div class="media">
+                  <img src="/assets/img/case1.jpg" alt="card 1">
+                </div>
+                <p class="text" data-i18n="c1.text">
+                  CGI and editing that instantly upgrades perception — clean, editorial, and premium.
+                </p>
+              </div>
+            </article>
+
+            <article class="stackCard"
+              style="z-index: 2; background: rgba(44,120,115,.14); border-color: rgba(44,120,115,.20);">
+              <div class="inner">
+                <div class="num">02</div>
+                <div class="title" data-i18n="c2.title">360° creative powerhouse</div>
+                <div class="media">
+                  <img src="/assets/img/case2.jpg" alt="card 2">
+                </div>
+                <p class="text" data-i18n="c2.text">
+                  From CGI to SMM and tech — one coherent system when the project needs it.
+                </p>
+              </div>
+            </article>
+
+            <article class="stackCard"
+              style="z-index: 3; background: rgba(0,68,69,.12); border-color: rgba(0,68,69,.22);">
+              <div class="inner">
+                <div class="num">03</div>
+                <div class="title" data-i18n="c3.title">Workflow that feels effortless</div>
+                <div class="media">
+                  <video autoplay muted loop playsinline preload="metadata">
+                    <source src="/assets/video/shw1.mp4" type="video/mp4">
+                  </video>
+                </div>
+                <p class="text" data-i18n="c3.text">
+                  Brief → Moodboard → Test frame → Production → Polish → Delivery pack.
+                </p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CASES -->
+    <section class="section sm">
+      <div class="container">
+        <h2 class="h2" data-i18n="cases.h">Selected Work</h2>
+        <p class="lead" data-i18n="cases.sub">4 cases. Same grid. Same sizing. No chaos.</p>
+        <div class="hairline"></div>
+
+        <div class="caseGrid" style="margin-top:16px;">
+
+          <a class="caseCard" href="/work.html">
+            <div class="caseThumb"><img src="/assets/img/case1.jpg" alt=""></div>
+
+            <div class="caseOverlay">
+              <div class="ovTitle" data-i18n="case1.t"></div>
+              <div class="ovText" data-i18n="case1.d"></div>
+              <div class="ovLink" data-i18n="case.more"></div>
+            </div>
+
+            <div class="caseInfo">
+              <span class="tag">CGI</span>
+              <div class="caseTitle">Case 01 — Product CGI</div>
+              <div class="caseDesc">Hero video + stills pack.</div>
+            </div>
+          </a>
+
+          <a class="caseCard" href="/work.html">
+            <div class="caseThumb"><img src="/assets/img/case2.jpg" alt=""></div>
+
+            <div class="caseOverlay">
+              <div class="ovTitle" data-i18n="case2.t"></div>
+              <div class="ovText" data-i18n="case2.d"></div>
+              <div class="ovLink" data-i18n="case.more"></div>
+            </div>
+
+            <div class="caseInfo">
+              <span class="tag">VIDEO</span>
+              <div class="caseTitle">Case 02 — Cinematic Edit</div>
+              <div class="caseDesc">Editing, color, sound.</div>
+            </div>
+          </a>
+
+          <a class="caseCard" href="/work.html">
+            <div class="caseThumb"><img src="/assets/img/case3.jpg" alt=""></div>
+
+            <div class="caseOverlay">
+              <div class="ovTitle" data-i18n="case3.t"></div>
+              <div class="ovText" data-i18n="case3.d"></div>
+              <div class="ovLink" data-i18n="case.more"></div>
+            </div>
+
+            <div class="caseInfo">
+              <span class="tag">SMM</span>
+              <div class="caseTitle">Case 03 — Content System</div>
+              <div class="caseDesc">Strategy + templates + monthly.</div>
+            </div>
+          </a>
+
+          <a class="caseCard" href="/work.html">
+            <div class="caseThumb"><img src="/assets/img/case4.jpg" alt=""></div>
+
+            <div class="caseOverlay">
+              <div class="ovTitle" data-i18n="case4.t"></div>
+              <div class="ovText" data-i18n="case4.d"></div>
+              <div class="ovLink" data-i18n="case.more"></div>
+            </div>
+
+            <div class="caseInfo">
+              <span class="tag">TECH</span>
+              <div class="caseTitle">Case 04 — Automation</div>
+              <div class="caseDesc">Landing + lead routing.</div>
+            </div>
+          </a>
+
+          <!-- NEW: BRANDING -->
+          <a class="caseCard" href="/work.html">
+            <div class="caseThumb"><img src="/assets/img/case5.jpg" alt=""></div>
+
+            <div class="caseOverlay">
+              <div class="ovTitle" data-i18n="case5.t"></div>
+              <div class="ovText" data-i18n="case5.d"></div>
+              <div class="ovLink" data-i18n="case.more"></div>
+            </div>
+
+            <div class="caseInfo">
+              <span class="tag">BRAND</span>
+              <div class="caseTitle">Case 05 — Branding</div>
+              <div class="caseDesc">Identity + guidelines.</div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footerRow">
+        <div>
+          <div style="font-weight:900;" data-i18n="footer.a">thenuvior</div>
+          <div class="small" data-i18n="footer.b">CGI • 3D • Video Post • SMM • Tech</div>
+        </div>
+        <div class="small">
+          <div data-i18n="footer.c">Email</div>
+          <a href="mailto:thenuvior@gmail.com" style="font-weight:900;">thenuvior@gmail.com</a>
+        </div>
+        <div class="small">© <span id="y"></span></div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="/assets/js/i18n.js"></script>
+  <script src="/assets/js/app.js"></script>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+    window.TN_LANG?.initLang();
+  </script>
+</body>
+
+</html>

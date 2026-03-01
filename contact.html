@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — thenuvior</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css"/>
+
+  <style>
+    .macWindow{
+      width:min(860px, 100%);
+      margin: 0 auto;
+      border-radius: 22px;
+      overflow:hidden;
+      border: 1px solid rgba(0,0,0,.10);
+      background: rgba(255,255,255,.92);
+      box-shadow: 0 18px 60px rgba(0,0,0,.08);
+      backdrop-filter: blur(14px);
+    }
+    .macHeader{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(0,0,0,.08);
+      background: rgba(0,0,0,.02);
+      font-weight:900;
+    }
+    .dots{ display:flex; gap:8px; }
+    .d{ width:12px; height:12px; border-radius:999px; box-shadow: inset 0 0 2px rgba(0,0,0,.12); }
+    .d.r{ background:#ff5f56; } .d.y{ background:#ffbd2e; } .d.g{ background:#27c93f; }
+
+    .formPad{ padding: 18px; }
+    .row2{ display:grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    @media(max-width:700px){ .row2{ grid-template-columns:1fr; } }
+
+    .inp, .sel, .ta{
+      width:100%;
+      border-radius: 12px;
+      border: 1px solid rgba(0,0,0,.10);
+      padding: 12px;
+      font-family: inherit;
+      font-size: 13px;
+      outline: none;
+      background: rgba(255,255,255,.9);
+    }
+    .ta{ min-height: 160px; resize: vertical; }
+    .actions{ display:flex; gap:10px; flex-wrap:wrap; margin-top: 12px; }
+  </style>
+</head>
+<body>
+<main class="frame">
+
+  <header class="header">
+    <a class="brand" href="/index.html">
+      <div class="brandLogo"><img src="/assets/img/logo.png" alt=""></div>
+      <div class="brandText"><b>thenuvior</b><span>CGI • Creative Studio</span></div>
+    </a>
+
+    <div class="rightZone">
+      <div class="lang"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
+
+      <nav class="nav">
+        <a class="pill" data-nav href="/index.html" data-i18n="nav.home">Home</a>
+        <a class="pill" data-nav href="/work.html" data-i18n="nav.work">Work</a>
+        <a class="pill" data-nav href="/services.html" data-i18n="nav.services">Services</a>
+        <a class="pill" data-nav href="/team.html" data-i18n="nav.team">Team</a>
+        <a class="pill" data-nav href="/contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <button class="burger" id="burger"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="drawer" id="drawer">
+    <div class="drawerPanel">
+      <div class="drawerTop"><div>Menu</div><button class="xBtn" id="drawerClose">✕</button></div>
+      <div class="drawerLinks">
+        <a class="dLink" href="/index.html" data-i18n="nav.home">Home</a>
+        <a class="dLink" href="/work.html" data-i18n="nav.work">Work</a>
+        <a class="dLink" href="/services.html" data-i18n="nav.services">Services</a>
+        <a class="dLink" href="/team.html" data-i18n="nav.team">Team</a>
+        <a class="dLink" href="/contact.html" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="drawerBottom">
+        <div class="small">Language</div>
+        <div class="lang"><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section sm">
+    <div class="container">
+      <h1 class="h1" data-i18n="ct.h">Contact</h1>
+      <p class="lead" data-i18n="ct.sub">Write a message — we'll get back to you soon.</p>
+      <div class="hairline"></div>
+    </div>
+  </section>
+
+  <section class="section sm">
+    <div class="container">
+      <div class="macWindow">
+        <div class="macHeader">
+          <div class="dots"><div class="d r"></div><div class="d y"></div><div class="d g"></div></div>
+          <div>Get in touch — thenuvior</div>
+        </div>
+
+        <form class="formPad" action="https://formsubmit.co/thenuvior@gmail.com" method="POST">
+          <input type="text" name="_honey" style="display:none">
+          <input type="hidden" name="_subject" value="Website message — thenuvior">
+          <input type="hidden" name="_captcha" value="true">
+
+          <div class="row2">
+            <input class="inp" name="name" placeholder="Your name" required>
+            <input class="inp" type="email" name="email" placeholder="Email" required>
+          </div>
+
+          <div class="row2" style="margin-top:10px;">
+            <input class="inp" name="contact" placeholder="Telegram / phone (optional)">
+            <select class="sel" name="service">
+              <option>CGI / 3D</option>
+              <option>Video post-production</option>
+              <option>SMM system</option>
+              <option>Tech & automation</option>
+            </select>
+          </div>
+
+          <textarea class="ta" name="message" placeholder="Describe your project: what you need, deadline, links, budget (if any)" required style="margin-top:10px;"></textarea>
+
+          <div class="actions">
+            <button class="btn dark" type="submit" data-i18n="ct.send">Send</button>
+            <a class="btn dark" href="mailto:thenuvior@gmail.com" data-i18n="ct.direct">Email directly</a>
+          </div>
+
+         
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footerRow">
+      <div>
+        <div style="font-weight:900;" data-i18n="footer.a">thenuvior</div>
+        <div class="small" data-i18n="footer.b">CGI • 3D • Video Post • SMM • Tech</div>
+      </div>
+      <div class="small">
+        <div data-i18n="footer.c">Email</div>
+        <a href="mailto:thenuvior@gmail.com" style="font-weight:900;">thenuvior@gmail.com</a>
+      </div>
+      <div class="small">© <span id="y"></span></div>
+    </div>
+  </footer>
+
+</main>
+
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/app.js"></script>
+<script>
+  document.getElementById("y").textContent = new Date().getFullYear();
+  window.TN_LANG?.initLang();
+</script>
+</body>
+</html>
